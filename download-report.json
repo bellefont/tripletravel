@@ -1,0 +1,13 @@
+{
+  "files_saved_this_run": 0,
+  "failures": [
+    [
+      "media/0dd505f2aeb4dc50-326874_535629.jpeg",
+      "HTTP 404"
+    ],
+    [
+      "media/8162a34a0d76062c-1200px-Montpellier_-_Op\u00e9ra_Com\u00e9die_kj5jpy.jpg",
+      "'ascii' codec can't encode character '\\xe9' in position 107: ordinal not in range(128)"
+    ]
+  ]
+}
